@@ -1,0 +1,16 @@
+api_version = "2024-01"
+
+[[extensions]]
+type = "theme"
+name = "Back In Stock Widget"
+handle = "notify-me-widget"
+
+[[extensions.blocks]]
+type = "app"
+name = "Notify Me Button"
+path = "blocks/notify-button.liquid"
+
+[[extensions.blocks]]
+type = "embed"
+name = "Back In Stock Script"
+path = "blocks/embed.liquid"

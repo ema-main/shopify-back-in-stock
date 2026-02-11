@@ -1,0 +1,197 @@
+/**
+ * Back In Stock - Notify Me Button Styles
+ */
+
+.bis-notify-container {
+  margin: 1rem 0;
+  font-family: inherit;
+}
+
+/* Button State */
+.bis-button-wrapper {
+  text-align: left;
+}
+
+.bis-notify-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bis-notify-button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.bis-notify-button:active {
+  transform: translateY(0);
+}
+
+.bis-bell-icon {
+  flex-shrink: 0;
+}
+
+.bis-waitlist-count {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.bis-count-number {
+  font-weight: 600;
+}
+
+/* Form State */
+.bis-form-wrapper {
+  max-width: 400px;
+}
+
+.bis-email-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bis-input-group {
+  display: flex;
+  gap: 0;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bis-email-input {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  background: #fff;
+}
+
+.bis-email-input::placeholder {
+  color: #9ca3af;
+}
+
+.bis-email-input:focus {
+  outline: none;
+}
+
+.bis-input-group:focus-within {
+  border-color: #000;
+  box-shadow: 0 0 0 1px #000;
+}
+
+.bis-submit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.875rem 1rem;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.bis-submit-button:hover {
+  opacity: 0.9;
+}
+
+.bis-arrow-icon {
+  flex-shrink: 0;
+}
+
+.bis-error-message {
+  margin: 0;
+  padding: 0.5rem;
+  font-size: 0.875rem;
+  color: #dc2626;
+  background: #fef2f2;
+  border-radius: 4px;
+}
+
+/* Success State */
+.bis-success-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 4px;
+}
+
+.bis-check-icon {
+  flex-shrink: 0;
+}
+
+.bis-success-message {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #166534;
+}
+
+/* Loading State */
+.bis-loading-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.bis-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e5e7eb;
+  border-top-color: #000;
+  border-radius: 50%;
+  animation: bis-spin 0.8s linear infinite;
+}
+
+@keyframes bis-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .bis-notify-button {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .bis-form-wrapper {
+    max-width: 100%;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .bis-email-input {
+    background: #1f2937;
+    color: #fff;
+  }
+  
+  .bis-email-input::placeholder {
+    color: #6b7280;
+  }
+  
+  .bis-input-group {
+    border-color: #374151;
+  }
+  
+  .bis-waitlist-count {
+    color: #9ca3af;
+  }
+}

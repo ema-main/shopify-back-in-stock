@@ -1,0 +1,32 @@
+name = "Back In Stock"
+client_id = "YOUR_CLIENT_ID"
+application_url = "https://your-app-url.com"
+handle = "back-in-stock"
+
+[access_scopes]
+scopes = "read_products,read_inventory,write_customers"
+
+[auth]
+redirect_urls = [
+  "https://your-app-url.com/auth/callback",
+  "https://your-app-url.com/auth/shopify/callback",
+  "https://your-app-url.com/api/auth/callback"
+]
+
+[webhooks]
+api_version = "2024-01"
+
+[[webhooks.subscriptions]]
+topics = [ "products/update" ]
+uri = "/webhooks"
+
+[[webhooks.subscriptions]]
+topics = [ "inventory_levels/update" ]
+uri = "/webhooks"
+
+[pos]
+embedded = false
+
+[build]
+automatically_update_urls_on_dev = true
+dev_store_url = "your-dev-store.myshopify.com"

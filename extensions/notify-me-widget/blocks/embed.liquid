@@ -1,0 +1,25 @@
+{% comment %}
+  Back In Stock - Embed Script
+  This embeds the necessary configuration for the widget
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "Back In Stock Script",
+  "target": "head",
+  "settings": [
+    {
+      "type": "text",
+      "id": "api_endpoint",
+      "label": "API Endpoint",
+      "default": "/apps/back-in-stock/api/waitlist",
+      "info": "The endpoint for the back-in-stock API"
+    }
+  ]
+}
+{% endschema %}
+
+<script>
+  window.BIS_API_ENDPOINT = "{{ block.settings.api_endpoint }}";
+  window.BIS_SHOP_DOMAIN = "{{ shop.permanent_domain }}";
+</script>
